@@ -1,0 +1,31 @@
+BUG 1: parser.checkIfWeirdYAML raised TypeError: argument of type 'int' is not iterable
+       input: (-346,)
+BUG 2: parser.checkIfValidHelm raised TypeError: argument of type 'float' is not iterable
+       input: (1.5,)
+BUG 3: parser.keyMiner raised RecursionError: maximum recursion depth exceeded in comparison
+       input: ({'key': {'key': {'key': {'key': {'key': {...}}}}}}, 'BrCs')
+BUG 4: parser.getKeyRecursively raised RecursionError: maximum recursion depth exceeded
+       input: ({'key': {'key': {'key': {'key': {'key': {...}}}}}}, [('key', 0), ('key', 1), ('key', 2), ('key', 3), ('key', 4), ('key', 5), ...])
+BUG 5: parser.getSingleDict4MultiDocs raised IndexError: list index out of range
+       input: ([[], {}, {}],)
+BUG 6: parser.getSingleDict4MultiDocs raised TypeError: unsupported operand type(s) for +: 'float' and 'str'
+       input: ([[{1.5: 805}, -55], {1.5: {1.5: 'XA;\x0cz<9)3`^i7nPR;\r', 3: None}}, 't]*', []],)
+BUG 7: parser.find_json_path_keys raised TypeError: expected string or bytes-like object, got 'float'
+       input: ({1.5: ';:"qX3@<YzGuQ', 'eu,3-EU': 1.5},)
+BUG 8: parser.find_json_path_keys raised RecursionError: maximum recursion depth exceeded while calling a Python object
+       input: ({'key': {'key': {'key': {'key': {'key': {...}}}}}},)
+BUG 9: parser.loadMultiYAML raised TypeError: expected string or bytes-like object, got 'datetime.date'
+       input: ('/tmp/tmps5hlmadf.yaml',)
+BUG 10: scanner.scanForSecrets raised RecursionError: maximum recursion depth exceeded
+       input: ({'key': {'key': {'key': {'key': {'key': {...}}}}}},)
+BUG 11: scanner.scanForHTTP raised TypeError: expected string or bytes-like object, got 'NoneType'
+       input: ('/tmp/tmp3ws1p3d6.yaml',)
+BUG 12: scanner.scanForHTTP raised CalledProcessError: Command '['yq', '.upstream url | key | line ', '/tmp/tmptml4mktc.yaml']' returned non-zero exit stat
+       input: ('/tmp/tmptml4mktc.yaml',)
+BUG 13: scanner.scanForHTTP raised KeyError: '2'
+       input: ('/tmp/tmpfu1jlfyf.yaml',)
+BUG 14: scanner.scanForHTTP raised IndexError: list index out of range
+       input: ('/tmp/tmp_ex7ek6_.yaml',)
+BUG 15: graphtaint.constructHelmString raised TypeError: can only concatenate str (not "float") to str
+       input: ((1.5, 2, []),)
+Fuzzed 10 methods with 200 inputs each, found 15 bugs
