@@ -14,6 +14,7 @@ import pathlib as pl
 import re
 import subprocess
 import os
+import forensics
 
 #update basepath
 base_path = r" "
@@ -105,6 +106,7 @@ def checkIfValidK8SYaml(path2yaml):
     else: 
         if ( constants.API_V_KEYNAME in temp_ ) and (constants.KIND_KEY_NAME in temp_):
             val2ret = True 
+    forensics.getForensicLogger().info("valid Kubernetes manifest check for %s: %s", path2yaml, val2ret)
     return val2ret
 
 
@@ -149,12 +151,16 @@ def checkParseError( path_script ):
         except ruamel.yaml.parser.ParserError as parse_error:
             flag = False
             print(constants.YAML_SKIPPING_TEXT)           
+            forensics.getForensicLogger().error("parser error in %s: %s", path_script, parse_error)
         except ruamel.yaml.error.YAMLError as exc:
             flag = False
             print( constants.YAML_SKIPPING_TEXT  )    
+            forensics.getForensicLogger().error("YAML error in %s: %s", path_script, exc)
         except UnicodeDecodeError as err_: 
             flag = False
             print( constants.YAML_SKIPPING_TEXT  )
+            forensics.getForensicLogger().error("decode error in %s: %s", path_script, err_)
+    forensics.getForensicLogger().info("parse check for %s: %s", path_script, flag)
     return flag
 
 def loadMultiYAML( script_ ):
@@ -196,6 +202,7 @@ def loadMultiYAML( script_ ):
             #     print(type(d))
                 
         #print(dicts2ret)
+    forensics.getForensicLogger().info("loaded %s with %d documents", script_, len(dicts2ret))
     return dicts2ret
 
 
@@ -320,6 +327,7 @@ def show_line_for_paths(  filepath, key): #key_jsonpath_mapping is a global dict
     env_PATH = r"C:\ProgramData\Chocolatey\bin"
     lines = []
     adjusted_lines = []
+    forensics.getForensicLogger().info("looking up line numbers of key %s in %s", key, filepath)
     print("This is the mapping for the Key",key,"--->",key_jsonpath_mapping[key]) 
     # for k in key_jsonpath_mapping:
     #     print("Key--->",k, "Value--->",key_jsonpath_mapping[k])
@@ -358,6 +366,7 @@ def show_line_for_paths(  filepath, key): #key_jsonpath_mapping is a global dict
                     lines.append(line_number)
                 #print(lines)
                    
+    forensics.getForensicLogger().info("key %s found in %s at lines %s", key, filepath, lines)
     return lines
 
 

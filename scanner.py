@@ -10,6 +10,7 @@ import os
 import pandas as pd 
 import numpy as np
 import json
+import forensics
 from sarif_om import *
 from jschema_to_python.to_json import to_json
 
@@ -179,6 +180,7 @@ def scanForSecrets(yaml_d):
         if( len(unameList) > 0  )  or ( len(passwList) > 0  ) or ( len(keyList) > 0  ) :
             dic2ret_secret[key_] =  ( unameList, passwList, keyList ) 
     # print(dic2ret_secret)
+    forensics.getForensicLogger().info("secret keys found: %s", list(dic2ret_secret.keys()))
     return dic2ret_secret
 
 
@@ -220,6 +222,7 @@ def scanForOverPrivileges(script_path):
                         if(constants.CONTAINER_KW in key_lis_holder) and (constants.SECU_CONT_KW in key_lis_holder) and (constants.PRIVI_KW in key_lis_holder):
                             key_count += 1
                             privi_dict_return[key_count] = value_, key_lis_holder 
+                            forensics.getForensicLogger().warning("privileged container in %s at %s", script_path, key_lis_holder)
                             line_number = parser.show_line_for_paths(script_path, constants.PRIVI_KW)
                             for line in line_number:
                                 result= Result(rule_id='SLIKUBE_11',rule_index= 10, level='error',attachments = [] ,message=Message(text=" Privileged securityContext"))
@@ -322,6 +325,7 @@ def scanSingleManifest( path_to_script ):
     #valid_taint_privi  = scanForOverPrivileges( path_to_script )
     # print(valid_taint_privi) 
 
+    forensics.getForensicLogger().warning("%s: %d hard-coded secret keys: %s", path_to_script, len(dict_secret), list(dict_secret.keys()))
     return within_secret_, templ_secret_, valid_taint_secr 
 
 
@@ -635,6 +639,7 @@ def runScanner(dir2scan):
     all_content   = [] 
     all_yml_files = getYAMLFiles(dir2scan)
     val_cnt       = 0 
+    forensics.getForensicLogger().info("scan started for %s with %d YAML files", dir2scan, len(all_yml_files))
     for yml_ in all_yml_files:
         '''
         Need to filter out `.github/workflows.yml files` first 
@@ -657,6 +662,7 @@ def runScanner(dir2scan):
                 
                 val_cnt = val_cnt + 1 
                 print(constants.ANLYZING_KW + yml_ + constants.COUNT_PRINT_KW + yml_ +str(val_cnt) )
+                forensics.getForensicLogger().info("analyzing file %d: %s", val_cnt, yml_)
                
                 print("get valid taint secrets")
                 within_secret_, templ_secret_, valid_taint_secr  = scanSingleManifest( yml_ )
@@ -736,6 +742,7 @@ def runScanner(dir2scan):
         #print(sarif_json)       
 
 
+    forensics.getForensicLogger().info("scan finished for %s, %d files analyzed", dir2scan, val_cnt)
     return all_content, sarif_json
 
 
@@ -973,6 +980,7 @@ def scanForHTTP( path2script ):
                          
     
     # print(sh_files_configmaps) 
+    forensics.getForensicLogger().warning("%s: %d uses of HTTP without TLS", path2script, http_count)
     return sh_files_configmaps
 
 def scanForUnconfinedSeccomp(path_script ):
