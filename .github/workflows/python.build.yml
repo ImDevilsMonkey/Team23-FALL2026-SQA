@@ -1,10 +1,10 @@
-name: Build KubeTaint  
+name: SQA CI
 
 on:
   push:
-    branches: [ slikube-enhancement, master ]
+    branches: [ main ]
   pull_request:
-     branches: [ master ]
+    branches: [ main ]
 
 jobs:
   build:
@@ -12,26 +12,31 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-    - uses: actions/checkout@v2
+    - uses: actions/checkout@v6
     - name: Set up Python 3.11
-      uses: actions/setup-python@v2
+      uses: actions/setup-python@v6
       with:
         python-version: 3.11
-    # - name: Install Conda
-    #   uses: conda-incubator/setup-miniconda@v2
-        
+
     - name: Install Python Dependencies
-      run: | 
-        # conda env create -f environment.yml
-        # conda activate slikube-enhancement        
-        python -m pip install --upgrade pip
-        pip install flake8 pytest
-        pip install requests
-        pip install pandas
-        pip install PyYAML
-        pip install ruamel.yaml
-        pip install pathlib
-        # if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
-    - name: Run integration and taint-related tests 
       run: |
-        python TEST_PARSING.py  
+        python -m pip install --upgrade pip
+        pip install pandas numpy ruamel.yaml sarif-om jschema-to-python
+        sudo wget -qO /usr/local/bin/yq https://github.com/mikefarah/yq/releases/download/v4.44.3/yq_linux_amd64
+        sudo chmod +x /usr/local/bin/yq
+
+    - name: Run tests
+      run: |
+        python TEST_PARSING.py
+
+    - name: Run fuzzing
+      run: |
+        python fuzz.py
+
+    - name: Run forensics
+      run: |
+        rm -f slikube_forensics.log
+        mkdir forensics_demo
+        cp TEST_ARTIFACTS/fp.no.reso6.yaml TEST_ARTIFACTS/special.secret1.yaml TEST_ARTIFACTS/sample-nfs-server.yaml forensics_demo/
+        python -c "import scanner; scanner.runScanner('forensics_demo')"
+        cat slikube_forensics.log
