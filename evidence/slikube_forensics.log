@@ -1,318 +1,318 @@
-2026-11-29 18:04:12,296 | INFO | scanner.runScanner | scan started for forensics_demo with 3 YAML files
-2026-11-29 18:04:12,308 | INFO | parser.checkParseError | parse check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,308 | INFO | parser.loadMultiYAML | loaded forensics_demo/fp.no.reso6.yaml with 2 documents
-2026-11-29 18:04:12,308 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,313 | INFO | parser.checkParseError | parse check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,322 | INFO | parser.checkParseError | parse check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,322 | INFO | parser.loadMultiYAML | loaded forensics_demo/fp.no.reso6.yaml with 2 documents
-2026-11-29 18:04:12,323 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,323 | INFO | scanner.runScanner | analyzing file 1: forensics_demo/fp.no.reso6.yaml
-2026-11-29 18:04:12,332 | INFO | parser.checkParseError | parse check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,332 | INFO | parser.loadMultiYAML | loaded forensics_demo/fp.no.reso6.yaml with 2 documents
-2026-11-29 18:04:12,332 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,341 | INFO | parser.checkParseError | parse check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,341 | INFO | parser.loadMultiYAML | loaded forensics_demo/fp.no.reso6.yaml with 2 documents
-2026-11-29 18:04:12,341 | INFO | graphtaint.mineSecretGraph | secret taint flows for forensics_demo/fp.no.reso6.yaml: []
-2026-11-29 18:04:12,341 | WARNING | scanner.scanSingleManifest | forensics_demo/fp.no.reso6.yaml: 0 hard-coded secret keys: []
-2026-11-29 18:04:12,351 | INFO | parser.checkParseError | parse check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,351 | INFO | parser.loadMultiYAML | loaded forensics_demo/fp.no.reso6.yaml with 2 documents
-2026-11-29 18:04:12,351 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,362 | INFO | parser.checkParseError | parse check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,363 | INFO | parser.loadMultiYAML | loaded forensics_demo/fp.no.reso6.yaml with 2 documents
-2026-11-29 18:04:12,374 | INFO | parser.checkParseError | parse check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,374 | INFO | parser.loadMultiYAML | loaded forensics_demo/fp.no.reso6.yaml with 2 documents
-2026-11-29 18:04:12,374 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,385 | INFO | parser.checkParseError | parse check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,385 | INFO | parser.loadMultiYAML | loaded forensics_demo/fp.no.reso6.yaml with 2 documents
-2026-11-29 18:04:12,385 | INFO | parser.show_line_for_paths | looking up line numbers of key value in forensics_demo/fp.no.reso6.yaml
-2026-11-29 18:04:12,391 | INFO | parser.show_line_for_paths | key value found in forensics_demo/fp.no.reso6.yaml at lines [34]
-2026-11-29 18:04:12,391 | WARNING | scanner.scanForHTTP | forensics_demo/fp.no.reso6.yaml: 1 uses of HTTP without TLS
-2026-11-29 18:04:12,404 | INFO | parser.checkParseError | parse check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,405 | INFO | parser.loadMultiYAML | loaded forensics_demo/fp.no.reso6.yaml with 2 documents
-2026-11-29 18:04:12,405 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,418 | INFO | parser.checkParseError | parse check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,418 | INFO | parser.loadMultiYAML | loaded forensics_demo/fp.no.reso6.yaml with 2 documents
-2026-11-29 18:04:12,432 | INFO | parser.checkParseError | parse check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,432 | INFO | parser.loadMultiYAML | loaded forensics_demo/fp.no.reso6.yaml with 2 documents
-2026-11-29 18:04:12,432 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,445 | INFO | parser.checkParseError | parse check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,445 | INFO | parser.loadMultiYAML | loaded forensics_demo/fp.no.reso6.yaml with 2 documents
-2026-11-29 18:04:12,459 | INFO | parser.checkParseError | parse check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,460 | INFO | parser.loadMultiYAML | loaded forensics_demo/fp.no.reso6.yaml with 2 documents
-2026-11-29 18:04:12,460 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,473 | INFO | parser.checkParseError | parse check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,473 | INFO | parser.loadMultiYAML | loaded forensics_demo/fp.no.reso6.yaml with 2 documents
-2026-11-29 18:04:12,487 | INFO | parser.checkParseError | parse check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,487 | INFO | parser.loadMultiYAML | loaded forensics_demo/fp.no.reso6.yaml with 2 documents
-2026-11-29 18:04:12,487 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,500 | INFO | parser.checkParseError | parse check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,500 | INFO | parser.loadMultiYAML | loaded forensics_demo/fp.no.reso6.yaml with 2 documents
-2026-11-29 18:04:12,501 | INFO | parser.show_line_for_paths | looking up line numbers of key spec in forensics_demo/fp.no.reso6.yaml
-2026-11-29 18:04:12,506 | INFO | parser.show_line_for_paths | key spec found in forensics_demo/fp.no.reso6.yaml at lines [8, 42]
-2026-11-29 18:04:12,517 | INFO | parser.checkParseError | parse check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,517 | INFO | parser.loadMultiYAML | loaded forensics_demo/fp.no.reso6.yaml with 2 documents
-2026-11-29 18:04:12,517 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,527 | INFO | parser.checkParseError | parse check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,527 | INFO | parser.loadMultiYAML | loaded forensics_demo/fp.no.reso6.yaml with 2 documents
-2026-11-29 18:04:12,527 | INFO | parser.show_line_for_paths | looking up line numbers of key spec in forensics_demo/fp.no.reso6.yaml
-2026-11-29 18:04:12,532 | INFO | parser.show_line_for_paths | key spec found in forensics_demo/fp.no.reso6.yaml at lines [8, 42]
-2026-11-29 18:04:12,545 | INFO | parser.checkParseError | parse check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,545 | INFO | parser.loadMultiYAML | loaded forensics_demo/fp.no.reso6.yaml with 2 documents
-2026-11-29 18:04:12,545 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,558 | INFO | parser.checkParseError | parse check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,559 | INFO | parser.loadMultiYAML | loaded forensics_demo/fp.no.reso6.yaml with 2 documents
-2026-11-29 18:04:12,572 | INFO | parser.checkParseError | parse check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,573 | INFO | parser.loadMultiYAML | loaded forensics_demo/fp.no.reso6.yaml with 2 documents
-2026-11-29 18:04:12,573 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,586 | INFO | parser.checkParseError | parse check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,586 | INFO | parser.loadMultiYAML | loaded forensics_demo/fp.no.reso6.yaml with 2 documents
-2026-11-29 18:04:12,600 | INFO | parser.checkParseError | parse check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,600 | INFO | parser.loadMultiYAML | loaded forensics_demo/fp.no.reso6.yaml with 2 documents
-2026-11-29 18:04:12,600 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,613 | INFO | parser.checkParseError | parse check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,614 | INFO | parser.loadMultiYAML | loaded forensics_demo/fp.no.reso6.yaml with 2 documents
-2026-11-29 18:04:12,627 | INFO | parser.checkParseError | parse check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,627 | INFO | parser.loadMultiYAML | loaded forensics_demo/fp.no.reso6.yaml with 2 documents
-2026-11-29 18:04:12,627 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,640 | INFO | parser.checkParseError | parse check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,641 | INFO | parser.loadMultiYAML | loaded forensics_demo/fp.no.reso6.yaml with 2 documents
-2026-11-29 18:04:12,654 | INFO | parser.checkParseError | parse check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,654 | INFO | parser.loadMultiYAML | loaded forensics_demo/fp.no.reso6.yaml with 2 documents
-2026-11-29 18:04:12,654 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,667 | INFO | parser.checkParseError | parse check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,667 | INFO | parser.loadMultiYAML | loaded forensics_demo/fp.no.reso6.yaml with 2 documents
-2026-11-29 18:04:12,681 | INFO | parser.checkParseError | parse check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,681 | INFO | parser.loadMultiYAML | loaded forensics_demo/fp.no.reso6.yaml with 2 documents
-2026-11-29 18:04:12,681 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,694 | INFO | parser.checkParseError | parse check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,695 | INFO | parser.loadMultiYAML | loaded forensics_demo/fp.no.reso6.yaml with 2 documents
-2026-11-29 18:04:12,708 | INFO | parser.checkParseError | parse check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,708 | INFO | parser.loadMultiYAML | loaded forensics_demo/fp.no.reso6.yaml with 2 documents
-2026-11-29 18:04:12,708 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,721 | INFO | parser.checkParseError | parse check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,721 | INFO | parser.loadMultiYAML | loaded forensics_demo/fp.no.reso6.yaml with 2 documents
-2026-11-29 18:04:12,731 | INFO | parser.checkParseError | parse check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,731 | INFO | parser.loadMultiYAML | loaded forensics_demo/fp.no.reso6.yaml with 2 documents
-2026-11-29 18:04:12,731 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,741 | INFO | parser.checkParseError | parse check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,742 | INFO | parser.loadMultiYAML | loaded forensics_demo/fp.no.reso6.yaml with 2 documents
-2026-11-29 18:04:12,753 | INFO | parser.checkParseError | parse check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,753 | INFO | parser.loadMultiYAML | loaded forensics_demo/fp.no.reso6.yaml with 2 documents
-2026-11-29 18:04:12,753 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,768 | INFO | parser.checkParseError | parse check for forensics_demo/fp.no.reso6.yaml: True
-2026-11-29 18:04:12,768 | INFO | parser.loadMultiYAML | loaded forensics_demo/fp.no.reso6.yaml with 2 documents
-2026-11-29 18:04:12,794 | INFO | parser.checkParseError | parse check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:12,795 | INFO | parser.loadMultiYAML | loaded forensics_demo/special.secret1.yaml with 6 documents
-2026-11-29 18:04:12,795 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:12,806 | INFO | parser.checkParseError | parse check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:12,827 | INFO | parser.checkParseError | parse check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:12,828 | INFO | parser.loadMultiYAML | loaded forensics_demo/special.secret1.yaml with 6 documents
-2026-11-29 18:04:12,828 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:12,828 | INFO | scanner.runScanner | analyzing file 2: forensics_demo/special.secret1.yaml
-2026-11-29 18:04:12,849 | INFO | parser.checkParseError | parse check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:12,849 | INFO | parser.loadMultiYAML | loaded forensics_demo/special.secret1.yaml with 6 documents
-2026-11-29 18:04:12,850 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:12,871 | INFO | parser.checkParseError | parse check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:12,871 | INFO | parser.loadMultiYAML | loaded forensics_demo/special.secret1.yaml with 6 documents
-2026-11-29 18:04:12,876 | INFO | scanner.scanForSecrets | secret keys found: ['postgresql-user', 'postgresql-password', 'rabbitmq-user', 'rabbitmq-password']
-2026-11-29 18:04:12,877 | INFO | parser.show_line_for_paths | looking up line numbers of key postgresql-user in forensics_demo/special.secret1.yaml
-2026-11-29 18:04:12,882 | INFO | parser.show_line_for_paths | key postgresql-user found in forensics_demo/special.secret1.yaml at lines [8]
-2026-11-29 18:04:12,882 | INFO | graphtaint.mineSecretGraph | secret taint flows for forensics_demo/special.secret1.yaml: []
-2026-11-29 18:04:12,883 | INFO | parser.show_line_for_paths | looking up line numbers of key postgresql-password in forensics_demo/special.secret1.yaml
-2026-11-29 18:04:12,887 | INFO | parser.show_line_for_paths | key postgresql-password found in forensics_demo/special.secret1.yaml at lines [16]
-2026-11-29 18:04:12,887 | INFO | graphtaint.mineSecretGraph | secret taint flows for forensics_demo/special.secret1.yaml: []
-2026-11-29 18:04:12,887 | INFO | parser.show_line_for_paths | looking up line numbers of key rabbitmq-user in forensics_demo/special.secret1.yaml
-2026-11-29 18:04:12,892 | INFO | parser.show_line_for_paths | key rabbitmq-user found in forensics_demo/special.secret1.yaml at lines [23]
-2026-11-29 18:04:12,892 | INFO | graphtaint.mineSecretGraph | secret taint flows for forensics_demo/special.secret1.yaml: []
-2026-11-29 18:04:12,892 | INFO | parser.show_line_for_paths | looking up line numbers of key rabbitmq-password in forensics_demo/special.secret1.yaml
-2026-11-29 18:04:12,897 | INFO | parser.show_line_for_paths | key rabbitmq-password found in forensics_demo/special.secret1.yaml at lines [31]
-2026-11-29 18:04:12,897 | INFO | graphtaint.mineSecretGraph | secret taint flows for forensics_demo/special.secret1.yaml: []
-2026-11-29 18:04:12,897 | INFO | graphtaint.mineSecretGraph | secret taint flows for forensics_demo/special.secret1.yaml: []
-2026-11-29 18:04:12,897 | WARNING | scanner.scanSingleManifest | forensics_demo/special.secret1.yaml: 4 hard-coded secret keys: ['postgresql-user', 'postgresql-password', 'rabbitmq-user', 'rabbitmq-password']
-2026-11-29 18:04:12,917 | INFO | parser.checkParseError | parse check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:12,917 | INFO | parser.loadMultiYAML | loaded forensics_demo/special.secret1.yaml with 6 documents
-2026-11-29 18:04:12,918 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:12,939 | INFO | parser.checkParseError | parse check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:12,939 | INFO | parser.loadMultiYAML | loaded forensics_demo/special.secret1.yaml with 6 documents
-2026-11-29 18:04:12,960 | INFO | parser.checkParseError | parse check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:12,960 | INFO | parser.loadMultiYAML | loaded forensics_demo/special.secret1.yaml with 6 documents
-2026-11-29 18:04:12,960 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:12,982 | INFO | parser.checkParseError | parse check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:12,982 | INFO | parser.loadMultiYAML | loaded forensics_demo/special.secret1.yaml with 6 documents
-2026-11-29 18:04:12,982 | WARNING | scanner.scanForHTTP | forensics_demo/special.secret1.yaml: 0 uses of HTTP without TLS
-2026-11-29 18:04:13,003 | INFO | parser.checkParseError | parse check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,003 | INFO | parser.loadMultiYAML | loaded forensics_demo/special.secret1.yaml with 6 documents
-2026-11-29 18:04:13,003 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,023 | INFO | parser.checkParseError | parse check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,023 | INFO | parser.loadMultiYAML | loaded forensics_demo/special.secret1.yaml with 6 documents
-2026-11-29 18:04:13,043 | INFO | parser.checkParseError | parse check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,043 | INFO | parser.loadMultiYAML | loaded forensics_demo/special.secret1.yaml with 6 documents
-2026-11-29 18:04:13,044 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,062 | INFO | parser.checkParseError | parse check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,062 | INFO | parser.loadMultiYAML | loaded forensics_demo/special.secret1.yaml with 6 documents
-2026-11-29 18:04:13,079 | INFO | parser.checkParseError | parse check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,079 | INFO | parser.loadMultiYAML | loaded forensics_demo/special.secret1.yaml with 6 documents
-2026-11-29 18:04:13,079 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,096 | INFO | parser.checkParseError | parse check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,096 | INFO | parser.loadMultiYAML | loaded forensics_demo/special.secret1.yaml with 6 documents
-2026-11-29 18:04:13,113 | INFO | parser.checkParseError | parse check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,114 | INFO | parser.loadMultiYAML | loaded forensics_demo/special.secret1.yaml with 6 documents
-2026-11-29 18:04:13,114 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,131 | INFO | parser.checkParseError | parse check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,131 | INFO | parser.loadMultiYAML | loaded forensics_demo/special.secret1.yaml with 6 documents
-2026-11-29 18:04:13,148 | INFO | parser.checkParseError | parse check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,148 | INFO | parser.loadMultiYAML | loaded forensics_demo/special.secret1.yaml with 6 documents
-2026-11-29 18:04:13,149 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,167 | INFO | parser.checkParseError | parse check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,168 | INFO | parser.loadMultiYAML | loaded forensics_demo/special.secret1.yaml with 6 documents
-2026-11-29 18:04:13,168 | INFO | parser.show_line_for_paths | looking up line numbers of key spec in forensics_demo/special.secret1.yaml
-2026-11-29 18:04:13,172 | INFO | parser.show_line_for_paths | key spec found in forensics_demo/special.secret1.yaml at lines [37, 100]
-2026-11-29 18:04:13,197 | INFO | parser.checkParseError | parse check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,197 | INFO | parser.loadMultiYAML | loaded forensics_demo/special.secret1.yaml with 6 documents
-2026-11-29 18:04:13,197 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,221 | INFO | parser.checkParseError | parse check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,221 | INFO | parser.loadMultiYAML | loaded forensics_demo/special.secret1.yaml with 6 documents
-2026-11-29 18:04:13,240 | INFO | parser.checkParseError | parse check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,241 | INFO | parser.loadMultiYAML | loaded forensics_demo/special.secret1.yaml with 6 documents
-2026-11-29 18:04:13,241 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,262 | INFO | parser.checkParseError | parse check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,263 | INFO | parser.loadMultiYAML | loaded forensics_demo/special.secret1.yaml with 6 documents
-2026-11-29 18:04:13,284 | INFO | parser.checkParseError | parse check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,284 | INFO | parser.loadMultiYAML | loaded forensics_demo/special.secret1.yaml with 6 documents
-2026-11-29 18:04:13,284 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,306 | INFO | parser.checkParseError | parse check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,307 | INFO | parser.loadMultiYAML | loaded forensics_demo/special.secret1.yaml with 6 documents
-2026-11-29 18:04:13,327 | INFO | parser.checkParseError | parse check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,328 | INFO | parser.loadMultiYAML | loaded forensics_demo/special.secret1.yaml with 6 documents
-2026-11-29 18:04:13,328 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,349 | INFO | parser.checkParseError | parse check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,349 | INFO | parser.loadMultiYAML | loaded forensics_demo/special.secret1.yaml with 6 documents
-2026-11-29 18:04:13,373 | INFO | parser.checkParseError | parse check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,373 | INFO | parser.loadMultiYAML | loaded forensics_demo/special.secret1.yaml with 6 documents
-2026-11-29 18:04:13,373 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,396 | INFO | parser.checkParseError | parse check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,396 | INFO | parser.loadMultiYAML | loaded forensics_demo/special.secret1.yaml with 6 documents
-2026-11-29 18:04:13,418 | INFO | parser.checkParseError | parse check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,418 | INFO | parser.loadMultiYAML | loaded forensics_demo/special.secret1.yaml with 6 documents
-2026-11-29 18:04:13,419 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,440 | INFO | parser.checkParseError | parse check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,440 | INFO | parser.loadMultiYAML | loaded forensics_demo/special.secret1.yaml with 6 documents
-2026-11-29 18:04:13,464 | INFO | parser.checkParseError | parse check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,464 | INFO | parser.loadMultiYAML | loaded forensics_demo/special.secret1.yaml with 6 documents
-2026-11-29 18:04:13,465 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,509 | INFO | parser.checkParseError | parse check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,509 | INFO | parser.loadMultiYAML | loaded forensics_demo/special.secret1.yaml with 6 documents
-2026-11-29 18:04:13,532 | INFO | parser.checkParseError | parse check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,532 | INFO | parser.loadMultiYAML | loaded forensics_demo/special.secret1.yaml with 6 documents
-2026-11-29 18:04:13,532 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,552 | INFO | parser.checkParseError | parse check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,552 | INFO | parser.loadMultiYAML | loaded forensics_demo/special.secret1.yaml with 6 documents
-2026-11-29 18:04:13,573 | INFO | parser.checkParseError | parse check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,573 | INFO | parser.loadMultiYAML | loaded forensics_demo/special.secret1.yaml with 6 documents
-2026-11-29 18:04:13,573 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,594 | INFO | parser.checkParseError | parse check for forensics_demo/special.secret1.yaml: True
-2026-11-29 18:04:13,594 | INFO | parser.loadMultiYAML | loaded forensics_demo/special.secret1.yaml with 6 documents
-2026-11-29 18:04:13,604 | INFO | parser.checkParseError | parse check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,604 | INFO | parser.loadMultiYAML | loaded forensics_demo/sample-nfs-server.yaml with 1 documents
-2026-11-29 18:04:13,604 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,606 | INFO | parser.checkParseError | parse check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,609 | INFO | parser.checkParseError | parse check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,609 | INFO | parser.loadMultiYAML | loaded forensics_demo/sample-nfs-server.yaml with 1 documents
-2026-11-29 18:04:13,609 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,609 | INFO | scanner.runScanner | analyzing file 3: forensics_demo/sample-nfs-server.yaml
-2026-11-29 18:04:13,613 | INFO | parser.checkParseError | parse check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,613 | INFO | parser.loadMultiYAML | loaded forensics_demo/sample-nfs-server.yaml with 1 documents
-2026-11-29 18:04:13,613 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,617 | INFO | parser.checkParseError | parse check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,617 | INFO | parser.loadMultiYAML | loaded forensics_demo/sample-nfs-server.yaml with 1 documents
-2026-11-29 18:04:13,617 | INFO | graphtaint.mineSecretGraph | secret taint flows for forensics_demo/sample-nfs-server.yaml: []
-2026-11-29 18:04:13,617 | WARNING | scanner.scanSingleManifest | forensics_demo/sample-nfs-server.yaml: 0 hard-coded secret keys: []
-2026-11-29 18:04:13,622 | INFO | parser.checkParseError | parse check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,622 | INFO | parser.loadMultiYAML | loaded forensics_demo/sample-nfs-server.yaml with 1 documents
-2026-11-29 18:04:13,622 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,625 | INFO | parser.checkParseError | parse check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,625 | INFO | parser.loadMultiYAML | loaded forensics_demo/sample-nfs-server.yaml with 1 documents
-2026-11-29 18:04:13,625 | WARNING | scanner.scanForOverPrivileges | privileged container in forensics_demo/sample-nfs-server.yaml at ['spec', 'containers', '0', 'securityContext', 'privileged', True]
-2026-11-29 18:04:13,626 | INFO | parser.show_line_for_paths | looking up line numbers of key privileged in forensics_demo/sample-nfs-server.yaml
-2026-11-29 18:04:13,631 | INFO | parser.show_line_for_paths | key privileged found in forensics_demo/sample-nfs-server.yaml at lines [11]
-2026-11-29 18:04:13,636 | INFO | parser.checkParseError | parse check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,636 | INFO | parser.loadMultiYAML | loaded forensics_demo/sample-nfs-server.yaml with 1 documents
-2026-11-29 18:04:13,636 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,641 | INFO | parser.checkParseError | parse check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,641 | INFO | parser.loadMultiYAML | loaded forensics_demo/sample-nfs-server.yaml with 1 documents
-2026-11-29 18:04:13,642 | WARNING | scanner.scanForHTTP | forensics_demo/sample-nfs-server.yaml: 0 uses of HTTP without TLS
-2026-11-29 18:04:13,645 | INFO | parser.checkParseError | parse check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,646 | INFO | parser.loadMultiYAML | loaded forensics_demo/sample-nfs-server.yaml with 1 documents
-2026-11-29 18:04:13,646 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,651 | INFO | parser.checkParseError | parse check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,651 | INFO | parser.loadMultiYAML | loaded forensics_demo/sample-nfs-server.yaml with 1 documents
-2026-11-29 18:04:13,656 | INFO | parser.checkParseError | parse check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,656 | INFO | parser.loadMultiYAML | loaded forensics_demo/sample-nfs-server.yaml with 1 documents
-2026-11-29 18:04:13,656 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,661 | INFO | parser.checkParseError | parse check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,661 | INFO | parser.loadMultiYAML | loaded forensics_demo/sample-nfs-server.yaml with 1 documents
-2026-11-29 18:04:13,666 | INFO | parser.checkParseError | parse check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,666 | INFO | parser.loadMultiYAML | loaded forensics_demo/sample-nfs-server.yaml with 1 documents
-2026-11-29 18:04:13,666 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,670 | INFO | parser.checkParseError | parse check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,671 | INFO | parser.loadMultiYAML | loaded forensics_demo/sample-nfs-server.yaml with 1 documents
-2026-11-29 18:04:13,671 | INFO | parser.show_line_for_paths | looking up line numbers of key spec in forensics_demo/sample-nfs-server.yaml
-2026-11-29 18:04:13,675 | INFO | parser.show_line_for_paths | key spec found in forensics_demo/sample-nfs-server.yaml at lines [5]
-2026-11-29 18:04:13,679 | INFO | parser.checkParseError | parse check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,679 | INFO | parser.loadMultiYAML | loaded forensics_demo/sample-nfs-server.yaml with 1 documents
-2026-11-29 18:04:13,679 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,684 | INFO | parser.checkParseError | parse check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,684 | INFO | parser.loadMultiYAML | loaded forensics_demo/sample-nfs-server.yaml with 1 documents
-2026-11-29 18:04:13,688 | INFO | parser.checkParseError | parse check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,688 | INFO | parser.loadMultiYAML | loaded forensics_demo/sample-nfs-server.yaml with 1 documents
-2026-11-29 18:04:13,688 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,692 | INFO | parser.checkParseError | parse check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,692 | INFO | parser.loadMultiYAML | loaded forensics_demo/sample-nfs-server.yaml with 1 documents
-2026-11-29 18:04:13,692 | INFO | parser.show_line_for_paths | looking up line numbers of key spec in forensics_demo/sample-nfs-server.yaml
-2026-11-29 18:04:13,697 | INFO | parser.show_line_for_paths | key spec found in forensics_demo/sample-nfs-server.yaml at lines [5]
-2026-11-29 18:04:13,701 | INFO | parser.checkParseError | parse check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,701 | INFO | parser.loadMultiYAML | loaded forensics_demo/sample-nfs-server.yaml with 1 documents
-2026-11-29 18:04:13,701 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,706 | INFO | parser.checkParseError | parse check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,706 | INFO | parser.loadMultiYAML | loaded forensics_demo/sample-nfs-server.yaml with 1 documents
-2026-11-29 18:04:13,710 | INFO | parser.checkParseError | parse check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,710 | INFO | parser.loadMultiYAML | loaded forensics_demo/sample-nfs-server.yaml with 1 documents
-2026-11-29 18:04:13,710 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,713 | INFO | parser.checkParseError | parse check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,713 | INFO | parser.loadMultiYAML | loaded forensics_demo/sample-nfs-server.yaml with 1 documents
-2026-11-29 18:04:13,717 | INFO | parser.checkParseError | parse check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,717 | INFO | parser.loadMultiYAML | loaded forensics_demo/sample-nfs-server.yaml with 1 documents
-2026-11-29 18:04:13,717 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,721 | INFO | parser.checkParseError | parse check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,721 | INFO | parser.loadMultiYAML | loaded forensics_demo/sample-nfs-server.yaml with 1 documents
-2026-11-29 18:04:13,724 | INFO | parser.checkParseError | parse check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,724 | INFO | parser.loadMultiYAML | loaded forensics_demo/sample-nfs-server.yaml with 1 documents
-2026-11-29 18:04:13,725 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,728 | INFO | parser.checkParseError | parse check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,728 | INFO | parser.loadMultiYAML | loaded forensics_demo/sample-nfs-server.yaml with 1 documents
-2026-11-29 18:04:13,732 | INFO | parser.checkParseError | parse check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,732 | INFO | parser.loadMultiYAML | loaded forensics_demo/sample-nfs-server.yaml with 1 documents
-2026-11-29 18:04:13,732 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,735 | INFO | parser.checkParseError | parse check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,735 | INFO | parser.loadMultiYAML | loaded forensics_demo/sample-nfs-server.yaml with 1 documents
-2026-11-29 18:04:13,739 | INFO | parser.checkParseError | parse check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,739 | INFO | parser.loadMultiYAML | loaded forensics_demo/sample-nfs-server.yaml with 1 documents
-2026-11-29 18:04:13,739 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,742 | INFO | parser.checkParseError | parse check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,742 | INFO | parser.loadMultiYAML | loaded forensics_demo/sample-nfs-server.yaml with 1 documents
-2026-11-29 18:04:13,746 | INFO | parser.checkParseError | parse check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,746 | INFO | parser.loadMultiYAML | loaded forensics_demo/sample-nfs-server.yaml with 1 documents
-2026-11-29 18:04:13,746 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,750 | INFO | parser.checkParseError | parse check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,750 | INFO | parser.loadMultiYAML | loaded forensics_demo/sample-nfs-server.yaml with 1 documents
-2026-11-29 18:04:13,754 | INFO | parser.checkParseError | parse check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,754 | INFO | parser.loadMultiYAML | loaded forensics_demo/sample-nfs-server.yaml with 1 documents
-2026-11-29 18:04:13,754 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,757 | INFO | parser.checkParseError | parse check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,757 | INFO | parser.loadMultiYAML | loaded forensics_demo/sample-nfs-server.yaml with 1 documents
-2026-11-29 18:04:13,761 | INFO | parser.checkParseError | parse check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,761 | INFO | parser.loadMultiYAML | loaded forensics_demo/sample-nfs-server.yaml with 1 documents
-2026-11-29 18:04:13,761 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,765 | INFO | parser.checkParseError | parse check for forensics_demo/sample-nfs-server.yaml: True
-2026-11-29 18:04:13,765 | INFO | parser.loadMultiYAML | loaded forensics_demo/sample-nfs-server.yaml with 1 documents
-2026-11-29 18:04:13,773 | INFO | scanner.runScanner | scan finished for forensics_demo, 3 files analyzed
+2026-11-30 12:47:44,279 | INFO | scanner.runScanner | scan started for forensics_demo with 3 YAML files
+2026-11-30 12:47:44,290 | INFO | parser.checkParseError | parse check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,291 | INFO | parser.loadMultiYAML | loaded forensics_demo\fp.no.reso6.yaml with 2 documents
+2026-11-30 12:47:44,291 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,294 | INFO | parser.checkParseError | parse check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,302 | INFO | parser.checkParseError | parse check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,302 | INFO | parser.loadMultiYAML | loaded forensics_demo\fp.no.reso6.yaml with 2 documents
+2026-11-30 12:47:44,302 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,302 | INFO | scanner.runScanner | analyzing file 1: forensics_demo\fp.no.reso6.yaml
+2026-11-30 12:47:44,311 | INFO | parser.checkParseError | parse check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,312 | INFO | parser.loadMultiYAML | loaded forensics_demo\fp.no.reso6.yaml with 2 documents
+2026-11-30 12:47:44,312 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,319 | INFO | parser.checkParseError | parse check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,319 | INFO | parser.loadMultiYAML | loaded forensics_demo\fp.no.reso6.yaml with 2 documents
+2026-11-30 12:47:44,319 | INFO | graphtaint.mineSecretGraph | secret taint flows for forensics_demo\fp.no.reso6.yaml: []
+2026-11-30 12:47:44,319 | WARNING | scanner.scanSingleManifest | forensics_demo\fp.no.reso6.yaml: 0 hard-coded secret keys: []
+2026-11-30 12:47:44,327 | INFO | parser.checkParseError | parse check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,328 | INFO | parser.loadMultiYAML | loaded forensics_demo\fp.no.reso6.yaml with 2 documents
+2026-11-30 12:47:44,328 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,336 | INFO | parser.checkParseError | parse check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,336 | INFO | parser.loadMultiYAML | loaded forensics_demo\fp.no.reso6.yaml with 2 documents
+2026-11-30 12:47:44,346 | INFO | parser.checkParseError | parse check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,346 | INFO | parser.loadMultiYAML | loaded forensics_demo\fp.no.reso6.yaml with 2 documents
+2026-11-30 12:47:44,346 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,354 | INFO | parser.checkParseError | parse check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,354 | INFO | parser.loadMultiYAML | loaded forensics_demo\fp.no.reso6.yaml with 2 documents
+2026-11-30 12:47:44,354 | INFO | parser.show_line_for_paths | looking up line numbers of key value in forensics_demo\fp.no.reso6.yaml
+2026-11-30 12:47:44,388 | INFO | parser.show_line_for_paths | key value found in forensics_demo\fp.no.reso6.yaml at lines [35]
+2026-11-30 12:47:44,388 | WARNING | scanner.scanForHTTP | forensics_demo\fp.no.reso6.yaml: 1 uses of HTTP without TLS
+2026-11-30 12:47:44,397 | INFO | parser.checkParseError | parse check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,397 | INFO | parser.loadMultiYAML | loaded forensics_demo\fp.no.reso6.yaml with 2 documents
+2026-11-30 12:47:44,398 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,405 | INFO | parser.checkParseError | parse check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,405 | INFO | parser.loadMultiYAML | loaded forensics_demo\fp.no.reso6.yaml with 2 documents
+2026-11-30 12:47:44,414 | INFO | parser.checkParseError | parse check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,414 | INFO | parser.loadMultiYAML | loaded forensics_demo\fp.no.reso6.yaml with 2 documents
+2026-11-30 12:47:44,414 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,423 | INFO | parser.checkParseError | parse check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,423 | INFO | parser.loadMultiYAML | loaded forensics_demo\fp.no.reso6.yaml with 2 documents
+2026-11-30 12:47:44,431 | INFO | parser.checkParseError | parse check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,432 | INFO | parser.loadMultiYAML | loaded forensics_demo\fp.no.reso6.yaml with 2 documents
+2026-11-30 12:47:44,432 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,440 | INFO | parser.checkParseError | parse check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,440 | INFO | parser.loadMultiYAML | loaded forensics_demo\fp.no.reso6.yaml with 2 documents
+2026-11-30 12:47:44,449 | INFO | parser.checkParseError | parse check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,449 | INFO | parser.loadMultiYAML | loaded forensics_demo\fp.no.reso6.yaml with 2 documents
+2026-11-30 12:47:44,449 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,457 | INFO | parser.checkParseError | parse check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,457 | INFO | parser.loadMultiYAML | loaded forensics_demo\fp.no.reso6.yaml with 2 documents
+2026-11-30 12:47:44,458 | INFO | parser.show_line_for_paths | looking up line numbers of key spec in forensics_demo\fp.no.reso6.yaml
+2026-11-30 12:47:44,490 | INFO | parser.show_line_for_paths | key spec found in forensics_demo\fp.no.reso6.yaml at lines [9, 43]
+2026-11-30 12:47:44,499 | INFO | parser.checkParseError | parse check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,499 | INFO | parser.loadMultiYAML | loaded forensics_demo\fp.no.reso6.yaml with 2 documents
+2026-11-30 12:47:44,499 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,506 | INFO | parser.checkParseError | parse check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,506 | INFO | parser.loadMultiYAML | loaded forensics_demo\fp.no.reso6.yaml with 2 documents
+2026-11-30 12:47:44,507 | INFO | parser.show_line_for_paths | looking up line numbers of key spec in forensics_demo\fp.no.reso6.yaml
+2026-11-30 12:47:44,537 | INFO | parser.show_line_for_paths | key spec found in forensics_demo\fp.no.reso6.yaml at lines [9, 43]
+2026-11-30 12:47:44,546 | INFO | parser.checkParseError | parse check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,546 | INFO | parser.loadMultiYAML | loaded forensics_demo\fp.no.reso6.yaml with 2 documents
+2026-11-30 12:47:44,546 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,555 | INFO | parser.checkParseError | parse check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,555 | INFO | parser.loadMultiYAML | loaded forensics_demo\fp.no.reso6.yaml with 2 documents
+2026-11-30 12:47:44,562 | INFO | parser.checkParseError | parse check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,562 | INFO | parser.loadMultiYAML | loaded forensics_demo\fp.no.reso6.yaml with 2 documents
+2026-11-30 12:47:44,562 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,571 | INFO | parser.checkParseError | parse check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,571 | INFO | parser.loadMultiYAML | loaded forensics_demo\fp.no.reso6.yaml with 2 documents
+2026-11-30 12:47:44,579 | INFO | parser.checkParseError | parse check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,579 | INFO | parser.loadMultiYAML | loaded forensics_demo\fp.no.reso6.yaml with 2 documents
+2026-11-30 12:47:44,580 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,588 | INFO | parser.checkParseError | parse check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,588 | INFO | parser.loadMultiYAML | loaded forensics_demo\fp.no.reso6.yaml with 2 documents
+2026-11-30 12:47:44,596 | INFO | parser.checkParseError | parse check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,597 | INFO | parser.loadMultiYAML | loaded forensics_demo\fp.no.reso6.yaml with 2 documents
+2026-11-30 12:47:44,597 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,604 | INFO | parser.checkParseError | parse check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,604 | INFO | parser.loadMultiYAML | loaded forensics_demo\fp.no.reso6.yaml with 2 documents
+2026-11-30 12:47:44,612 | INFO | parser.checkParseError | parse check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,612 | INFO | parser.loadMultiYAML | loaded forensics_demo\fp.no.reso6.yaml with 2 documents
+2026-11-30 12:47:44,612 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,620 | INFO | parser.checkParseError | parse check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,620 | INFO | parser.loadMultiYAML | loaded forensics_demo\fp.no.reso6.yaml with 2 documents
+2026-11-30 12:47:44,629 | INFO | parser.checkParseError | parse check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,629 | INFO | parser.loadMultiYAML | loaded forensics_demo\fp.no.reso6.yaml with 2 documents
+2026-11-30 12:47:44,629 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,637 | INFO | parser.checkParseError | parse check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,637 | INFO | parser.loadMultiYAML | loaded forensics_demo\fp.no.reso6.yaml with 2 documents
+2026-11-30 12:47:44,645 | INFO | parser.checkParseError | parse check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,645 | INFO | parser.loadMultiYAML | loaded forensics_demo\fp.no.reso6.yaml with 2 documents
+2026-11-30 12:47:44,645 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,653 | INFO | parser.checkParseError | parse check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,654 | INFO | parser.loadMultiYAML | loaded forensics_demo\fp.no.reso6.yaml with 2 documents
+2026-11-30 12:47:44,662 | INFO | parser.checkParseError | parse check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,662 | INFO | parser.loadMultiYAML | loaded forensics_demo\fp.no.reso6.yaml with 2 documents
+2026-11-30 12:47:44,662 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,668 | INFO | parser.checkParseError | parse check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,670 | INFO | parser.loadMultiYAML | loaded forensics_demo\fp.no.reso6.yaml with 2 documents
+2026-11-30 12:47:44,680 | INFO | parser.checkParseError | parse check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,680 | INFO | parser.loadMultiYAML | loaded forensics_demo\fp.no.reso6.yaml with 2 documents
+2026-11-30 12:47:44,680 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,688 | INFO | parser.checkParseError | parse check for forensics_demo\fp.no.reso6.yaml: True
+2026-11-30 12:47:44,688 | INFO | parser.loadMultiYAML | loaded forensics_demo\fp.no.reso6.yaml with 2 documents
+2026-11-30 12:47:44,697 | INFO | parser.checkParseError | parse check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,697 | INFO | parser.loadMultiYAML | loaded forensics_demo\sample-nfs-server.yaml with 1 documents
+2026-11-30 12:47:44,697 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,699 | INFO | parser.checkParseError | parse check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,701 | INFO | parser.checkParseError | parse check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,701 | INFO | parser.loadMultiYAML | loaded forensics_demo\sample-nfs-server.yaml with 1 documents
+2026-11-30 12:47:44,701 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,701 | INFO | scanner.runScanner | analyzing file 2: forensics_demo\sample-nfs-server.yaml
+2026-11-30 12:47:44,706 | INFO | parser.checkParseError | parse check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,706 | INFO | parser.loadMultiYAML | loaded forensics_demo\sample-nfs-server.yaml with 1 documents
+2026-11-30 12:47:44,706 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,709 | INFO | parser.checkParseError | parse check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,709 | INFO | parser.loadMultiYAML | loaded forensics_demo\sample-nfs-server.yaml with 1 documents
+2026-11-30 12:47:44,709 | INFO | graphtaint.mineSecretGraph | secret taint flows for forensics_demo\sample-nfs-server.yaml: []
+2026-11-30 12:47:44,709 | WARNING | scanner.scanSingleManifest | forensics_demo\sample-nfs-server.yaml: 0 hard-coded secret keys: []
+2026-11-30 12:47:44,712 | INFO | parser.checkParseError | parse check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,712 | INFO | parser.loadMultiYAML | loaded forensics_demo\sample-nfs-server.yaml with 1 documents
+2026-11-30 12:47:44,712 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,716 | INFO | parser.checkParseError | parse check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,716 | INFO | parser.loadMultiYAML | loaded forensics_demo\sample-nfs-server.yaml with 1 documents
+2026-11-30 12:47:44,716 | WARNING | scanner.scanForOverPrivileges | privileged container in forensics_demo\sample-nfs-server.yaml at ['spec', 'containers', '0', 'securityContext', 'privileged', True]
+2026-11-30 12:47:44,716 | INFO | parser.show_line_for_paths | looking up line numbers of key privileged in forensics_demo\sample-nfs-server.yaml
+2026-11-30 12:47:44,748 | INFO | parser.show_line_for_paths | key privileged found in forensics_demo\sample-nfs-server.yaml at lines [11]
+2026-11-30 12:47:44,752 | INFO | parser.checkParseError | parse check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,752 | INFO | parser.loadMultiYAML | loaded forensics_demo\sample-nfs-server.yaml with 1 documents
+2026-11-30 12:47:44,752 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,755 | INFO | parser.checkParseError | parse check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,755 | INFO | parser.loadMultiYAML | loaded forensics_demo\sample-nfs-server.yaml with 1 documents
+2026-11-30 12:47:44,756 | WARNING | scanner.scanForHTTP | forensics_demo\sample-nfs-server.yaml: 0 uses of HTTP without TLS
+2026-11-30 12:47:44,759 | INFO | parser.checkParseError | parse check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,759 | INFO | parser.loadMultiYAML | loaded forensics_demo\sample-nfs-server.yaml with 1 documents
+2026-11-30 12:47:44,759 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,762 | INFO | parser.checkParseError | parse check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,762 | INFO | parser.loadMultiYAML | loaded forensics_demo\sample-nfs-server.yaml with 1 documents
+2026-11-30 12:47:44,766 | INFO | parser.checkParseError | parse check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,766 | INFO | parser.loadMultiYAML | loaded forensics_demo\sample-nfs-server.yaml with 1 documents
+2026-11-30 12:47:44,766 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,769 | INFO | parser.checkParseError | parse check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,769 | INFO | parser.loadMultiYAML | loaded forensics_demo\sample-nfs-server.yaml with 1 documents
+2026-11-30 12:47:44,772 | INFO | parser.checkParseError | parse check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,772 | INFO | parser.loadMultiYAML | loaded forensics_demo\sample-nfs-server.yaml with 1 documents
+2026-11-30 12:47:44,772 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,777 | INFO | parser.checkParseError | parse check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,777 | INFO | parser.loadMultiYAML | loaded forensics_demo\sample-nfs-server.yaml with 1 documents
+2026-11-30 12:47:44,777 | INFO | parser.show_line_for_paths | looking up line numbers of key spec in forensics_demo\sample-nfs-server.yaml
+2026-11-30 12:47:44,809 | INFO | parser.show_line_for_paths | key spec found in forensics_demo\sample-nfs-server.yaml at lines [5]
+2026-11-30 12:47:44,813 | INFO | parser.checkParseError | parse check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,813 | INFO | parser.loadMultiYAML | loaded forensics_demo\sample-nfs-server.yaml with 1 documents
+2026-11-30 12:47:44,813 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,816 | INFO | parser.checkParseError | parse check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,816 | INFO | parser.loadMultiYAML | loaded forensics_demo\sample-nfs-server.yaml with 1 documents
+2026-11-30 12:47:44,820 | INFO | parser.checkParseError | parse check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,820 | INFO | parser.loadMultiYAML | loaded forensics_demo\sample-nfs-server.yaml with 1 documents
+2026-11-30 12:47:44,820 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,823 | INFO | parser.checkParseError | parse check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,823 | INFO | parser.loadMultiYAML | loaded forensics_demo\sample-nfs-server.yaml with 1 documents
+2026-11-30 12:47:44,823 | INFO | parser.show_line_for_paths | looking up line numbers of key spec in forensics_demo\sample-nfs-server.yaml
+2026-11-30 12:47:44,852 | INFO | parser.show_line_for_paths | key spec found in forensics_demo\sample-nfs-server.yaml at lines [5]
+2026-11-30 12:47:44,857 | INFO | parser.checkParseError | parse check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,857 | INFO | parser.loadMultiYAML | loaded forensics_demo\sample-nfs-server.yaml with 1 documents
+2026-11-30 12:47:44,857 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,859 | INFO | parser.checkParseError | parse check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,859 | INFO | parser.loadMultiYAML | loaded forensics_demo\sample-nfs-server.yaml with 1 documents
+2026-11-30 12:47:44,863 | INFO | parser.checkParseError | parse check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,863 | INFO | parser.loadMultiYAML | loaded forensics_demo\sample-nfs-server.yaml with 1 documents
+2026-11-30 12:47:44,863 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,867 | INFO | parser.checkParseError | parse check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,867 | INFO | parser.loadMultiYAML | loaded forensics_demo\sample-nfs-server.yaml with 1 documents
+2026-11-30 12:47:44,870 | INFO | parser.checkParseError | parse check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,870 | INFO | parser.loadMultiYAML | loaded forensics_demo\sample-nfs-server.yaml with 1 documents
+2026-11-30 12:47:44,870 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,873 | INFO | parser.checkParseError | parse check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,873 | INFO | parser.loadMultiYAML | loaded forensics_demo\sample-nfs-server.yaml with 1 documents
+2026-11-30 12:47:44,877 | INFO | parser.checkParseError | parse check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,877 | INFO | parser.loadMultiYAML | loaded forensics_demo\sample-nfs-server.yaml with 1 documents
+2026-11-30 12:47:44,878 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,880 | INFO | parser.checkParseError | parse check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,880 | INFO | parser.loadMultiYAML | loaded forensics_demo\sample-nfs-server.yaml with 1 documents
+2026-11-30 12:47:44,884 | INFO | parser.checkParseError | parse check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,884 | INFO | parser.loadMultiYAML | loaded forensics_demo\sample-nfs-server.yaml with 1 documents
+2026-11-30 12:47:44,884 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,887 | INFO | parser.checkParseError | parse check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,887 | INFO | parser.loadMultiYAML | loaded forensics_demo\sample-nfs-server.yaml with 1 documents
+2026-11-30 12:47:44,891 | INFO | parser.checkParseError | parse check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,891 | INFO | parser.loadMultiYAML | loaded forensics_demo\sample-nfs-server.yaml with 1 documents
+2026-11-30 12:47:44,891 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,894 | INFO | parser.checkParseError | parse check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,894 | INFO | parser.loadMultiYAML | loaded forensics_demo\sample-nfs-server.yaml with 1 documents
+2026-11-30 12:47:44,898 | INFO | parser.checkParseError | parse check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,898 | INFO | parser.loadMultiYAML | loaded forensics_demo\sample-nfs-server.yaml with 1 documents
+2026-11-30 12:47:44,898 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,901 | INFO | parser.checkParseError | parse check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,901 | INFO | parser.loadMultiYAML | loaded forensics_demo\sample-nfs-server.yaml with 1 documents
+2026-11-30 12:47:44,905 | INFO | parser.checkParseError | parse check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,905 | INFO | parser.loadMultiYAML | loaded forensics_demo\sample-nfs-server.yaml with 1 documents
+2026-11-30 12:47:44,905 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,908 | INFO | parser.checkParseError | parse check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,908 | INFO | parser.loadMultiYAML | loaded forensics_demo\sample-nfs-server.yaml with 1 documents
+2026-11-30 12:47:44,912 | INFO | parser.checkParseError | parse check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,913 | INFO | parser.loadMultiYAML | loaded forensics_demo\sample-nfs-server.yaml with 1 documents
+2026-11-30 12:47:44,913 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,915 | INFO | parser.checkParseError | parse check for forensics_demo\sample-nfs-server.yaml: True
+2026-11-30 12:47:44,915 | INFO | parser.loadMultiYAML | loaded forensics_demo\sample-nfs-server.yaml with 1 documents
+2026-11-30 12:47:44,938 | INFO | parser.checkParseError | parse check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:44,939 | INFO | parser.loadMultiYAML | loaded forensics_demo\special.secret1.yaml with 6 documents
+2026-11-30 12:47:44,939 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:44,948 | INFO | parser.checkParseError | parse check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:44,964 | INFO | parser.checkParseError | parse check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:44,964 | INFO | parser.loadMultiYAML | loaded forensics_demo\special.secret1.yaml with 6 documents
+2026-11-30 12:47:44,965 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:44,965 | INFO | scanner.runScanner | analyzing file 3: forensics_demo\special.secret1.yaml
+2026-11-30 12:47:44,982 | INFO | parser.checkParseError | parse check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:44,982 | INFO | parser.loadMultiYAML | loaded forensics_demo\special.secret1.yaml with 6 documents
+2026-11-30 12:47:44,982 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:44,998 | INFO | parser.checkParseError | parse check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:44,998 | INFO | parser.loadMultiYAML | loaded forensics_demo\special.secret1.yaml with 6 documents
+2026-11-30 12:47:45,002 | INFO | scanner.scanForSecrets | secret keys found: ['postgresql-user', 'postgresql-password', 'rabbitmq-user', 'rabbitmq-password']
+2026-11-30 12:47:45,003 | INFO | parser.show_line_for_paths | looking up line numbers of key postgresql-user in forensics_demo\special.secret1.yaml
+2026-11-30 12:47:45,035 | INFO | parser.show_line_for_paths | key postgresql-user found in forensics_demo\special.secret1.yaml at lines [9]
+2026-11-30 12:47:45,035 | INFO | graphtaint.mineSecretGraph | secret taint flows for forensics_demo\special.secret1.yaml: []
+2026-11-30 12:47:45,035 | INFO | parser.show_line_for_paths | looking up line numbers of key postgresql-password in forensics_demo\special.secret1.yaml
+2026-11-30 12:47:45,067 | INFO | parser.show_line_for_paths | key postgresql-password found in forensics_demo\special.secret1.yaml at lines [17]
+2026-11-30 12:47:45,067 | INFO | graphtaint.mineSecretGraph | secret taint flows for forensics_demo\special.secret1.yaml: []
+2026-11-30 12:47:45,067 | INFO | parser.show_line_for_paths | looking up line numbers of key rabbitmq-user in forensics_demo\special.secret1.yaml
+2026-11-30 12:47:45,100 | INFO | parser.show_line_for_paths | key rabbitmq-user found in forensics_demo\special.secret1.yaml at lines [24]
+2026-11-30 12:47:45,101 | INFO | graphtaint.mineSecretGraph | secret taint flows for forensics_demo\special.secret1.yaml: []
+2026-11-30 12:47:45,101 | INFO | parser.show_line_for_paths | looking up line numbers of key rabbitmq-password in forensics_demo\special.secret1.yaml
+2026-11-30 12:47:45,132 | INFO | parser.show_line_for_paths | key rabbitmq-password found in forensics_demo\special.secret1.yaml at lines [32]
+2026-11-30 12:47:45,132 | INFO | graphtaint.mineSecretGraph | secret taint flows for forensics_demo\special.secret1.yaml: []
+2026-11-30 12:47:45,133 | INFO | graphtaint.mineSecretGraph | secret taint flows for forensics_demo\special.secret1.yaml: []
+2026-11-30 12:47:45,133 | WARNING | scanner.scanSingleManifest | forensics_demo\special.secret1.yaml: 4 hard-coded secret keys: ['postgresql-user', 'postgresql-password', 'rabbitmq-user', 'rabbitmq-password']
+2026-11-30 12:47:45,148 | INFO | parser.checkParseError | parse check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,150 | INFO | parser.loadMultiYAML | loaded forensics_demo\special.secret1.yaml with 6 documents
+2026-11-30 12:47:45,150 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,165 | INFO | parser.checkParseError | parse check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,165 | INFO | parser.loadMultiYAML | loaded forensics_demo\special.secret1.yaml with 6 documents
+2026-11-30 12:47:45,181 | INFO | parser.checkParseError | parse check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,181 | INFO | parser.loadMultiYAML | loaded forensics_demo\special.secret1.yaml with 6 documents
+2026-11-30 12:47:45,182 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,196 | INFO | parser.checkParseError | parse check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,197 | INFO | parser.loadMultiYAML | loaded forensics_demo\special.secret1.yaml with 6 documents
+2026-11-30 12:47:45,197 | WARNING | scanner.scanForHTTP | forensics_demo\special.secret1.yaml: 0 uses of HTTP without TLS
+2026-11-30 12:47:45,213 | INFO | parser.checkParseError | parse check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,213 | INFO | parser.loadMultiYAML | loaded forensics_demo\special.secret1.yaml with 6 documents
+2026-11-30 12:47:45,213 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,228 | INFO | parser.checkParseError | parse check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,228 | INFO | parser.loadMultiYAML | loaded forensics_demo\special.secret1.yaml with 6 documents
+2026-11-30 12:47:45,244 | INFO | parser.checkParseError | parse check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,244 | INFO | parser.loadMultiYAML | loaded forensics_demo\special.secret1.yaml with 6 documents
+2026-11-30 12:47:45,244 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,259 | INFO | parser.checkParseError | parse check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,260 | INFO | parser.loadMultiYAML | loaded forensics_demo\special.secret1.yaml with 6 documents
+2026-11-30 12:47:45,275 | INFO | parser.checkParseError | parse check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,276 | INFO | parser.loadMultiYAML | loaded forensics_demo\special.secret1.yaml with 6 documents
+2026-11-30 12:47:45,276 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,291 | INFO | parser.checkParseError | parse check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,292 | INFO | parser.loadMultiYAML | loaded forensics_demo\special.secret1.yaml with 6 documents
+2026-11-30 12:47:45,309 | INFO | parser.checkParseError | parse check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,309 | INFO | parser.loadMultiYAML | loaded forensics_demo\special.secret1.yaml with 6 documents
+2026-11-30 12:47:45,309 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,324 | INFO | parser.checkParseError | parse check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,324 | INFO | parser.loadMultiYAML | loaded forensics_demo\special.secret1.yaml with 6 documents
+2026-11-30 12:47:45,341 | INFO | parser.checkParseError | parse check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,342 | INFO | parser.loadMultiYAML | loaded forensics_demo\special.secret1.yaml with 6 documents
+2026-11-30 12:47:45,342 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,357 | INFO | parser.checkParseError | parse check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,358 | INFO | parser.loadMultiYAML | loaded forensics_demo\special.secret1.yaml with 6 documents
+2026-11-30 12:47:45,358 | INFO | parser.show_line_for_paths | looking up line numbers of key spec in forensics_demo\special.secret1.yaml
+2026-11-30 12:47:45,390 | INFO | parser.show_line_for_paths | key spec found in forensics_demo\special.secret1.yaml at lines [38, 101]
+2026-11-30 12:47:45,407 | INFO | parser.checkParseError | parse check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,407 | INFO | parser.loadMultiYAML | loaded forensics_demo\special.secret1.yaml with 6 documents
+2026-11-30 12:47:45,407 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,423 | INFO | parser.checkParseError | parse check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,423 | INFO | parser.loadMultiYAML | loaded forensics_demo\special.secret1.yaml with 6 documents
+2026-11-30 12:47:45,439 | INFO | parser.checkParseError | parse check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,439 | INFO | parser.loadMultiYAML | loaded forensics_demo\special.secret1.yaml with 6 documents
+2026-11-30 12:47:45,440 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,456 | INFO | parser.checkParseError | parse check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,456 | INFO | parser.loadMultiYAML | loaded forensics_demo\special.secret1.yaml with 6 documents
+2026-11-30 12:47:45,473 | INFO | parser.checkParseError | parse check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,473 | INFO | parser.loadMultiYAML | loaded forensics_demo\special.secret1.yaml with 6 documents
+2026-11-30 12:47:45,473 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,488 | INFO | parser.checkParseError | parse check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,489 | INFO | parser.loadMultiYAML | loaded forensics_demo\special.secret1.yaml with 6 documents
+2026-11-30 12:47:45,505 | INFO | parser.checkParseError | parse check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,506 | INFO | parser.loadMultiYAML | loaded forensics_demo\special.secret1.yaml with 6 documents
+2026-11-30 12:47:45,506 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,533 | INFO | parser.checkParseError | parse check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,533 | INFO | parser.loadMultiYAML | loaded forensics_demo\special.secret1.yaml with 6 documents
+2026-11-30 12:47:45,550 | INFO | parser.checkParseError | parse check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,551 | INFO | parser.loadMultiYAML | loaded forensics_demo\special.secret1.yaml with 6 documents
+2026-11-30 12:47:45,551 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,566 | INFO | parser.checkParseError | parse check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,566 | INFO | parser.loadMultiYAML | loaded forensics_demo\special.secret1.yaml with 6 documents
+2026-11-30 12:47:45,582 | INFO | parser.checkParseError | parse check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,582 | INFO | parser.loadMultiYAML | loaded forensics_demo\special.secret1.yaml with 6 documents
+2026-11-30 12:47:45,582 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,597 | INFO | parser.checkParseError | parse check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,598 | INFO | parser.loadMultiYAML | loaded forensics_demo\special.secret1.yaml with 6 documents
+2026-11-30 12:47:45,614 | INFO | parser.checkParseError | parse check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,614 | INFO | parser.loadMultiYAML | loaded forensics_demo\special.secret1.yaml with 6 documents
+2026-11-30 12:47:45,614 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,629 | INFO | parser.checkParseError | parse check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,629 | INFO | parser.loadMultiYAML | loaded forensics_demo\special.secret1.yaml with 6 documents
+2026-11-30 12:47:45,646 | INFO | parser.checkParseError | parse check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,646 | INFO | parser.loadMultiYAML | loaded forensics_demo\special.secret1.yaml with 6 documents
+2026-11-30 12:47:45,646 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,661 | INFO | parser.checkParseError | parse check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,661 | INFO | parser.loadMultiYAML | loaded forensics_demo\special.secret1.yaml with 6 documents
+2026-11-30 12:47:45,679 | INFO | parser.checkParseError | parse check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,679 | INFO | parser.loadMultiYAML | loaded forensics_demo\special.secret1.yaml with 6 documents
+2026-11-30 12:47:45,679 | INFO | parser.checkIfValidK8SYaml | valid Kubernetes manifest check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,695 | INFO | parser.checkParseError | parse check for forensics_demo\special.secret1.yaml: True
+2026-11-30 12:47:45,695 | INFO | parser.loadMultiYAML | loaded forensics_demo\special.secret1.yaml with 6 documents
+2026-11-30 12:47:45,701 | INFO | scanner.runScanner | scan finished for forensics_demo, 3 files analyzed

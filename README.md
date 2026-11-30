@@ -1,8 +1,7 @@
-# TEAMNAME-FALL2026-SQA
+# Team23-FALL2026-SQA
 
-**Team name:** TEAMNAME
+**Team name:** Team23
 
 | Member | Email |
 |--------|-------|
-| MEMBER_1_NAME | MEMBER_1_EMAIL |
-| MEMBER_2_NAME | MEMBER_2_EMAIL |
+| Piyush Salve | pzs0119[at]auburn.edu |
